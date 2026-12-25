@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>COASTWATCH | Karachi Coastal Vegetation Assessment</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+
+    <div class="logo">COAST<span>WATCH</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#study">Study Area</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#analysis">NDVI Analysis</a>
+        <a href="#visualization">Map</a>
+        <a href="#results">Results</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="tagline">
+            REMOTE SENSING & WEB GIS PROJECT
+        </p>
+
+        <h1>
+            Karachi Coastal<br>
+            <span>Vegetation Assessment</span>
+        </h1>
+
+        <p>
+            Monitoring vegetation distribution and land cover
+            along the coastal region of Karachi, Pakistan,
+            using Sentinel-2 satellite imagery and NDVI analysis.
+        </p>
+
+        <a href="#analysis" class="hero-btn">
+            Explore NDVI Analysis
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECT OVERVIEW -->
+<section class="overview" id="study">
+
+    <div class="section-heading">
+
+        <p>PROJECT OVERVIEW</p>
+
+        <h2>Study Area & Project Details</h2>
+
+    </div>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+            <h3>Study Area</h3>
+            <p>Karachi Coastal Region</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Satellite Data</h3>
+            <p>Sentinel-2</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Analysis Year</h3>
+            <p>2025</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Study Area Size</h3>
+            <p>1906.63 km² (approx.)</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- METHODOLOGY -->
+<section class="methodology" id="methodology">
+
+    <div class="section-heading">
+
+        <p>RESEARCH APPROACH</p>
+
+        <h2>Methodology</h2>
+
+    </div>
+
+    <div class="method-grid">
+
+        <div class="method-card">
+            <span>01</span>
+            <h3>Study Area</h3>
+            <p>Defining the Karachi coastal study boundary.</p>
+        </div>
+
+        <div class="method-card">
+            <span>02</span>
+            <h3>Satellite Data</h3>
+            <p>Acquiring Sentinel-2 surface reflectance imagery.</p>
+        </div>
+
+        <div class="method-card">
+            <span>03</span>
+            <h3>Preprocessing</h3>
+            <p>Cloud masking and median image compositing.</p>
+        </div>
+
+        <div class="method-card">
+            <span>04</span>
+            <h3>NDVI Calculation</h3>
+            <p>Calculating vegetation index using B8 and B4.</p>
+        </div>
+
+        <div class="method-card">
+            <span>05</span>
+            <h3>Classification</h3>
+            <p>Classifying vegetation according to NDVI values.</p>
+        </div>
+
+        <div class="method-card">
+            <span>06</span>
+            <h3>Web GIS Mapping</h3>
+            <p>Displaying spatial results on a web platform.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NDVI ANALYSIS -->
+<section class="analysis" id="analysis">
+
+    <div class="section-heading">
+
+        <p>SATELLITE IMAGE ANALYSIS</p>
+
+        <h2>NDVI Analysis – 2025</h2>
+
+        <p>
+            Normalized Difference Vegetation Index
+        </p>
+
+    </div>
+
+    <div class="map-container">
+
+        <div class="map-heading">
+
+            <h3>Karachi Coastal Study Area</h3>
+
+            <span>Interactive Web GIS Map</span>
+
+        </div>
+
+        <div id="map"></div>
+
+        <div class="map-note">
+            Interactive basemap. NDVI raster visualization is
+            presented in the following section.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NDVI MAP SCREENSHOT -->
+<section class="ndvi-map" id="visualization">
+
+    <div class="section-heading">
+
+        <p>SPATIAL VISUALIZATION</p>
+
+        <h2>Karachi NDVI Map – 2025</h2>
+
+        <p>
+            Vegetation distribution across the coastal study area
+        </p>
+
+    </div>
+
+    <div class="ndvi-image-container">
+
+        <img
+            src="images/karachi_ndvi_2025.png"
+            alt="Karachi Coastal NDVI Map 2025"
+            class="ndvi-image"
+        >
+
+        <p class="ndvi-caption">
+            NDVI visualization of the Karachi coastal study area.
+            Source: Google Earth Engine.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- NDVI FORMULA -->
+<section class="formula-section">
+
+    <div class="section-heading">
+
+        <p>VEGETATION INDEX</p>
+
+        <h2>NDVI Calculation</h2>
+
+    </div>
+
+    <div class="formula-card">
+
+        <h2>NDVI = (NIR - Red) / (NIR + Red)</h2>
+
+        <p>
+            Sentinel-2 Band 8 represents Near Infrared (NIR),
+            while Band 4 represents Red reflectance.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- RESULTS -->
+<section class="results" id="results">
+
+    <div class="section-heading">
+
+        <p>SPATIAL FINDINGS</p>
+
+        <h2>Analysis Results</h2>
+
+    </div>
+
+    <div class="results-grid">
+
+        <div class="result-card">
+
+            <h3>NDVI Statistics</h3>
+
+            <p>
+                Minimum, maximum, mean and standard deviation.
+            </p>
+
+            <span>Awaiting verified GEE values</span>
+
+        </div>
+
+        <div class="result-card">
+
+            <h3>Vegetation Classes</h3>
+
+            <p>
+                Five categories based on NDVI values.
+            </p>
+
+            <span>Classification results pending</span>
+
+        </div>
+
+        <div class="result-card">
+
+            <h3>Area Analysis</h3>
+
+            <p>
+                Spatial area of each vegetation category.
+            </p>
+
+            <span>Awaiting verified GEE results</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONCLUSION -->
+<section class="conclusion">
+
+    <div class="section-heading">
+
+        <p>PROJECT SUMMARY</p>
+
+        <h2>Conclusion</h2>
+
+    </div>
+
+    <p>
+        This project uses Sentinel-2 satellite imagery and
+        Google Earth Engine to assess vegetation distribution
+        across the Karachi coastal study area. NDVI analysis
+        provides a spatial approach to understanding vegetation
+        patterns and their variation across the region.
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>COASTWATCH</h3>
+
+    <p>
+        Karachi Coastal Vegetation & Land Cover Assessment
+    </p>
+
+    <p>Remote Sensing & GIS | 2026</p>
+
+</footer>
+
+
+<!-- LEAFLET JAVASCRIPT -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+<!-- CUSTOM JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

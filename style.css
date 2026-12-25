@@ -1,0 +1,494 @@
+
+/* ============================================
+   KARACHI COASTAL ASSESSMENT WEBSITE
+   COASTWATCH | PROFESSIONAL WEB GIS DESIGN
+============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #102b3f;
+    --deep-blue: #17445b;
+    --ocean: #167d91;
+    --green: #36845e;
+    --light-green: #e9f3ed;
+    --white: #ffffff;
+    --background: #f5f8f7;
+    --text: #253746;
+    --muted: #73818b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #63c99a;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 28px;
+}
+
+.navbar nav a {
+    color: #e0e9ed;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #63c99a;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+    background:
+        linear-gradient(90deg,
+        rgba(10, 35, 52, 0.95),
+        rgba(10, 50, 65, 0.65)),
+        url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21')
+        center/cover;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.tagline {
+    color: #79d5a5;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 53px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #72d5a1;
+}
+
+.hero-content > p:not(.tagline) {
+    font-size: 16px;
+    color: #d5e2e8;
+    max-width: 620px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #39976d;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #26734f;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.section-heading > p:first-child {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+/* PROJECT OVERVIEW */
+
+.overview {
+    background: white;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    padding: 30px 20px;
+    background: var(--background);
+    border-bottom: 4px solid var(--green);
+    border-radius: 7px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+}
+
+.info-card h3 {
+    color: var(--deep-blue);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* METHODOLOGY */
+
+.methodology {
+    background: var(--light-green);
+}
+
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.method-card {
+    background: white;
+    padding: 28px;
+    border-radius: 8px;
+    border: 1px solid #e1ebe5;
+    transition: 0.3s;
+}
+
+.method-card:hover {
+    box-shadow: 0 10px 25px rgba(20, 55, 60, 0.1);
+    transform: translateY(-5px);
+}
+
+.method-card span {
+    color: var(--green);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.method-card h3 {
+    color: var(--navy);
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.method-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* NDVI ANALYSIS */
+
+.analysis {
+    background: white;
+}
+
+.map-container {
+    background: white;
+    border: 1px solid #dce5e8;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(15, 45, 60, 0.08);
+}
+
+.map-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+}
+
+.map-heading h3 {
+    color: var(--navy);
+    font-size: 17px;
+}
+
+.map-heading span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#map {
+    width: 100%;
+    height: 500px;
+    background: #e5eeee;
+}
+
+.map-note {
+    padding: 14px 20px;
+    font-size: 12px;
+    color: var(--muted);
+    background: #f7faf9;
+}
+
+/* NDVI SCREENSHOT */
+
+.ndvi-map {
+    background: var(--light-green);
+    text-align: center;
+}
+
+.ndvi-image-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(15, 45, 60, 0.10);
+}
+
+.ndvi-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #dce5e8;
+}
+
+.ndvi-caption {
+    padding: 15px 10px 5px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* FORMULA SECTION */
+
+.formula-section {
+    background: var(--light-green);
+}
+
+.formula-card {
+    background: white;
+    padding: 40px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid var(--green);
+}
+
+.formula-card h2 {
+    color: var(--deep-blue);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.formula-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* RESULTS */
+
+.results {
+    background: white;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.result-card {
+    padding: 30px;
+    background: var(--background);
+    border-radius: 8px;
+    border-top: 4px solid var(--ocean);
+    transition: 0.3s;
+}
+
+.result-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(15, 45, 60, 0.08);
+}
+
+.result-card h3 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.result-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.result-card span {
+    font-size: 12px;
+    color: var(--green);
+    font-weight: 700;
+}
+
+/* CONCLUSION */
+
+.conclusion {
+    background: var(--light-green);
+    text-align: center;
+}
+
+.conclusion > p {
+    max-width: 850px;
+    margin: auto;
+    color: #50636b;
+    font-size: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #71d4a0;
+    font-size: 23px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #c5d3da;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .method-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .info-grid,
+    .method-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .map-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    #map {
+        height: 380px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .ndvi-image-container {
+        padding: 8px;
+    }
+
+    .formula-card h2 {
+        font-size: 21px;
+    }
+
+}
